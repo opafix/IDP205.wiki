@@ -8,6 +8,3 @@ The current master branch is so close to the bleeding edge that it's hospitalise
 
 Please contact Tom (Opafix) or Lewis (Grelkis) with any questions about our code.
 
-***
-
-> Be Excellent to Each Other
